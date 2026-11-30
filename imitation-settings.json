@@ -1,0 +1,11 @@
+{
+  "lead": 13,
+  "batch_size": 4096,
+  "lr": 0.001,
+  "groups": "1,2",
+  "what_h": "none",
+  "epochs": 12,
+  "no_noise": false,
+  "core_hidden": 1024,
+  "core_layers": 3
+}

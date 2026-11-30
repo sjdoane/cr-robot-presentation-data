@@ -1,0 +1,82 @@
+{
+  "Stock KataCR": {
+    "rates": {
+      "presence_recall": 0.45642201834862384,
+      "presence_precision": 0.9900497512437811,
+      "team_recall": 0.43577981651376146,
+      "team_precision": 0.945273631840796,
+      "strict_recall": 0.40877598152424943,
+      "strict_precision": 0.8805970149253731,
+      "class_exact": 0.9246231155778895,
+      "class_base": 0.949748743718593,
+      "form": 0.9735449735449735,
+      "team": 0.9547738693467337,
+      "loc_median": 0.17250591492751025,
+      "loc_p95": 0.48226074419934667,
+      "row_bias": -0.08916789860785884,
+      "same_cell": 0.7177914110429447,
+      "bld_row_bias": 0.08616694963510188,
+      "bld_same_cell": 0.6666666666666666
+    },
+    "counts": {
+      "gt": 436,
+      "fn": 237,
+      "gt_known": 433,
+      "pres": 199,
+      "team_tp": 190,
+      "cls_n": 199,
+      "cls_exact": 184,
+      "cls_base": 189,
+      "strict_tp": 177,
+      "form_n": 189,
+      "form_ok": 184,
+      "team_n": 199,
+      "team_ok": 190,
+      "bld_n": 36,
+      "bld_dy": 3.1020101868636676,
+      "bld_same": 24,
+      "dt": 201,
+      "fp": 2
+    }
+  },
+  "Round 6": {
+    "rates": {
+      "presence_recall": 0.8761467889908257,
+      "presence_precision": 0.9870801033591732,
+      "team_recall": 0.841743119266055,
+      "team_precision": 0.9483204134366925,
+      "strict_recall": 0.8175519630484989,
+      "strict_precision": 0.9147286821705426,
+      "class_exact": 0.968503937007874,
+      "class_base": 0.9711286089238845,
+      "form": 0.9972972972972973,
+      "team": 0.9607329842931938,
+      "loc_median": 0.09187282399629372,
+      "loc_p95": 0.3471684376083931,
+      "row_bias": -0.02836872730513458,
+      "same_cell": 0.811377245508982,
+      "bld_row_bias": 0.04077960954647789,
+      "bld_same_cell": 0.875
+    },
+    "counts": {
+      "gt": 436,
+      "pres": 382,
+      "team_tp": 367,
+      "cls_n": 381,
+      "cls_exact": 369,
+      "cls_base": 370,
+      "strict_tp": 354,
+      "form_n": 370,
+      "form_ok": 369,
+      "team_n": 382,
+      "team_ok": 367,
+      "gt_known": 433,
+      "fn": 54,
+      "bld_n": 48,
+      "bld_dy": 1.957421258230939,
+      "bld_same": 42,
+      "dt": 387,
+      "fp": 5
+    }
+  }
+}
