@@ -1,0 +1,41 @@
+{
+  "rates": {
+    "presence_recall": 0.9105504587155964,
+    "presence_precision": 0.9730392156862745,
+    "team_recall": 0.8922018348623854,
+    "team_precision": 0.9534313725490197,
+    "strict_recall": 0.8452655889145496,
+    "strict_precision": 0.8970588235294118,
+    "class_exact": 0.9441624365482234,
+    "class_base": 0.9467005076142132,
+    "form": 0.9973190348525469,
+    "team": 0.9798488664987406,
+    "loc_median": 0.05987269239479617,
+    "loc_p95": 0.4279353481767307,
+    "row_bias": -0.003966036510776139,
+    "same_cell": 0.830945558739255,
+    "bld_row_bias": 0.04638762758387623,
+    "bld_same_cell": 0.8333333333333334
+  },
+  "counts": {
+    "gt": 436,
+    "pres": 397,
+    "team_tp": 389,
+    "cls_n": 394,
+    "cls_exact": 372,
+    "cls_base": 373,
+    "strict_tp": 366,
+    "form_n": 373,
+    "form_ok": 372,
+    "team_n": 397,
+    "team_ok": 389,
+    "gt_known": 433,
+    "fn": 39,
+    "bld_n": 48,
+    "bld_dy": 2.226606124026059,
+    "bld_same": 40,
+    "dt": 408,
+    "fp": 11
+  },
+  "strict_f1": 0.8703923900118906
+}

@@ -13,6 +13,10 @@ The scorer uses calibrated ground positions, a 1.5-tile matching gate and the pr
 
 [Counts for each frame](detector-frame-counts.csv) · [Full score breakdown](detector-scores.json) · [Original detector](https://github.com/wty-yy/KataCR) · [Earlier matched 30-frame benchmark](https://github.com/sjdoane/clash-royale-project/blob/92c7775193bc7e303d1358eacea70183d70c64e8/video_dataset/detector/REPORT.md)
 
+## Tracking across frames
+
+On the same 80 frames, adding the live unit tracker increased strict recall from 81.8% to 84.5% and F1 from 0.863 to 0.870. Strict precision went from 91.5% to 89.7%. The tracker confirms weaker boxes seen in successive frames and uses confidence-weighted votes for class and team. [Tracker counts and rates](tracker-scores.json)
+
 ## Recognizing a play over time
 
 The older slide measured the tracker’s recognition of opponent deployments. In a separate held-out match audit, it recognized 24 of 29 opponent plays (82.8%) and 52 of 54 own plays (96.3%). An event can be missed even when the detector correctly labels a visible unit in a later frame.
